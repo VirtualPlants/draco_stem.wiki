@@ -1,1 +1,1 @@
-<img src="https://team.inria.fr/virtualplants/files/2009/10/openalea_medium_notxt.png" alt="Openalea" width="60px"/> [Openalea community website](http://virtualplants.github.io/index.html)
+## <img src="https://team.inria.fr/virtualplants/files/2009/10/openalea_medium_notxt.png" alt="Openalea" width="60px"/> [Openalea community website](http://virtualplants.github.io/index.html)
