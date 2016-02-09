@@ -68,27 +68,28 @@ In the mesh project, there is an example that loads and displays a mesh as a Pro
 
 The script simply imports the main functions used to manipulate PropertyTopomesh objects.
 
-`import openalea.mesh`
+```python
+import openalea.mesh
 
-`from openalea.mesh import PropertyTopomesh`
-
-`from openalea.mesh.property_topomesh_io import read_ply_property_topomesh`
-
-`from openalea.mesh.property_topomesh_analysis import compute_topomesh_property`
+from openalea.mesh import PropertyTopomesh
+from openalea.mesh.property_topomesh_io import read_ply_property_topomesh
+from openalea.mesh.property_topomesh_analysis import compute_topomesh_property
+```
 
 Then it loads the mesh provided in the **share/data** directory of the **mesh** package, accessing it without need of absolute path.
 
-`from openalea.deploy.shared_data import shared_data`
+```python
+from openalea.deploy.shared_data import shared_data
+dirname = shared_data(openalea.mesh)
+filename = dirname + "/p194-t4_L1_topomesh.ply"
 
-`dirname = shared_data(openalea.mesh)`
-
-`filename = dirname + "/p194-t4_L1_topomesh.ply"`
-
-`topomesh = read_ply_property_topomesh(filename)`
-
+topomesh = read_ply_property_topomesh(filename)
+```
 To view the mesh, the only thing to do is the add the object to the world, that represents the set of objects known by the application, that will potentially be visualized by the appropriate applet.
 
-`world.add(topomesh,"topomesh")`
+```python
+world.add(topomesh,"topomesh")
+```
 
 The best way to run this script is to long press on the run icon and select "Run in shell". This way all the variables used in the script will still be available in the IPython shell.
 
