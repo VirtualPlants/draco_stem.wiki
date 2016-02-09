@@ -2,6 +2,10 @@
 
 Make sure you have everything installed (see main installation page)
 
+Update the Tissue Mesh source repository (draco_stem) with the command
+
+`git pull`
+
 # Launching TissueLab
 
 To launch OpenAlea open a terminal and type:
