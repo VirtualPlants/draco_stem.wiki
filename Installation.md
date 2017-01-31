@@ -29,3 +29,84 @@ TODO
 CONDA_ROOT=`conda info --root`
 source ${CONDA_ROOT}/bin/activate root
 ```
+
+## Developer procedure
+
+* Install **git**
+
+* Create a file called `tissuelab.yml` containing the list of dependencies
+
+```
+name: tissuelab
+channels:
+  - openalea
+  - defaults
+dependencies:
+  - python=2.7
+  - ipython-qtconsole=3.2.1
+  - jinja2
+  - numpy
+  - scipy=0.16
+  - matplotlib=1.5.1
+  - pandas
+  - pillow
+  - vtk=5.10
+  - nose
+  - openalea.sconsx
+  - pip:
+      - pyqode.python
+```  
+ 
+* Define a new **conda** environment 
+ 
+```
+conda create -f tissuelab.yml
+``` 
+
+* Activate the environment
+
+```
+source activate tissuelab
+```
+
+* Download the OpenAlea sources and TissueLab packages to the directory of your choice and install them
+
+> You may have to do 
+> `export PREFIX=$CONDA_PREFIX`
+
+```
+git clone https://github.com/openalea/openalea.git
+cd openalea
+python multisetup.py develop --prefix=$CONDA_PREFIX
+```
+```
+git clone https://github.com/openalea/openalea-components.git
+cd openalea-components
+python multisetup.py develop --prefix=$CONDA_PREFIX
+```
+```
+git clone https://github.com/VirtualPlants/cellcomplex.git
+cd cellcomplex
+python setup.py develop --prefix=$CONDA_PREFIX
+```
+```
+git clone https://github.com/VirtualPlants/tissue_analysis.git
+cd tissue_analysis
+python setup.py develop --prefix=$CONDA_PREFIX
+```
+```
+git clone https://github.com/VirtualPlants/draco_stem.git
+cd draco_stem
+python setup.py develop --prefix=$CONDA_PREFIX
+```
+```
+git clone https://github.com/VirtualPlants/tissuelab.git
+cd tissuelab
+python setup.py develop --prefix=$CONDA_PREFIX
+```
+
+* Check your installation by going in the `draco_stem/test` directory and typing
+
+```
+nosetests -v
+```
