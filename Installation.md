@@ -72,35 +72,42 @@ source activate tissuelab
 git clone https://github.com/openalea/openalea.git
 cd openalea
 python multisetup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
 ```
 ```
 git clone https://github.com/openalea/openalea-components.git
 cd openalea-components
 python multisetup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
 ```
 ```
 git clone https://github.com/VirtualPlants/cellcomplex.git
 cd cellcomplex
 python setup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
 ```
 ```
 git clone https://github.com/VirtualPlants/tissue_analysis.git
 cd tissue_analysis
 python setup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
 ```
 ```
 git clone https://github.com/VirtualPlants/draco_stem.git
 cd draco_stem
 python setup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
 ```
 ```
 git clone https://github.com/VirtualPlants/tissuelab.git
 cd tissuelab
 python setup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
 ```
 
-* Check your installation by going in the `draco_stem/test` directory and typing
+* Check your installation by going in the test directory of the Draco-Stem package and running nosetests:
 
 ```
+cd draco_stem/test
 nosetests -v
 ```
