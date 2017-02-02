@@ -23,12 +23,6 @@ bash Miniconda-latest-MacOSX-x86_64.sh
 TODO
 ```
 
-* Activate **conda**
-
-```
-CONDA_ROOT=`conda info --root`
-source ${CONDA_ROOT}/bin/activate root
-```
 
 ## Developer procedure
 
@@ -60,7 +54,7 @@ dependencies:
 * Define a new **conda** environment 
  
 ```
-conda create -f tissuelab.yml
+conda env create -f tissuelab.yml
 ``` 
 
 * Activate the environment
@@ -72,7 +66,7 @@ source activate tissuelab
 * Download the OpenAlea sources and TissueLab packages to the directory of your choice and install them
 
 > You may have to do 
-> `export PREFIX=$CONDA_PREFIX`
+> `export PREFIX=$CONDA_ENV_PATH`
 
 ```
 git clone https://github.com/openalea/openalea.git
