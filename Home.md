@@ -1,10 +1,6 @@
 Welcome to the Draco-Stem wiki!
 
-<p style="text-align: center;">
-
-<image src=https://github.com/VirtualPlants/draco_stem/blob/master/logo.png?raw=True width=200>
-
-</p>
+![](https://github.com/VirtualPlants/draco_stem/blob/master/logo.png)
 
 # Index
 
