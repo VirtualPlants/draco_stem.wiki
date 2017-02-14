@@ -24,7 +24,7 @@ TODO
 ```
 
 > Conda tips:
-* Get out of the current conda environment : `source deactivate``
+* Get out of the current conda environment : `source deactivate`
 * View the available environments : `conda env list`
 
 ## Developer procedure
