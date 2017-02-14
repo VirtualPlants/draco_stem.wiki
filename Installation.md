@@ -23,6 +23,9 @@ bash Miniconda-latest-MacOSX-x86_64.sh
 TODO
 ```
 
+> Conda tips:
+* Get out of the current conda environment : `source deactivate``
+* View the available environments : `conda env list`
 
 ## Developer procedure
 
