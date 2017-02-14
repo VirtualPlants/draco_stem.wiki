@@ -21,8 +21,9 @@
 
 * In TissueLab, load the project provided in the Draco-Stem package
 	* Go to *File/Open Project*
-	* Add *draco_stem/oalab* as a new project directory
-	* Select the **draco-stem** project and open it
+        * Click on "+ Add More Items" to add a new project directory
+	* Add the *draco_stem/oalab* directory of your draco_stem installation
+	* Select the **draco-stem** project in and open it by clicking on OK
 
 <img src="https://github.com/VirtualPlants/draco_stem/wiki/images/TissueLab4.jpg"> 
 	
