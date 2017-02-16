@@ -8,10 +8,10 @@
 
 * In a terminal window, type `oalab` and then select the *Tissue* environment, or directly type `oalab -e tissue`
 
-* In TissueLab main window, add the widgets to enable mesh manipulation :
-	* **Viewer 3D** (*present by default*)
-	* **World Controls** (*present by default*)
-	* **Topomesh Controls** ([procedure](https://github.com/VirtualPlants/draco_stem/wiki/PropertyTopomesh-in-TissueLab#adding-the-propertytopomesh-applet))
+* In TissueLab main window, you might need to add the widgets to enable mesh manipulation :
+	* **Viewer 3D** : should be present by default in the bottom right corner
+	* **World Controls** : should be present by default in the bottom left corner (with an empty combobox)
+	* **Topomesh Controls** : follow [this procedure](https://github.com/VirtualPlants/draco_stem/wiki/PropertyTopomesh-in-TissueLab#adding-the-propertytopomesh-applet)) to add it in the bottom left corner
 
 <img src="https://github.com/VirtualPlants/draco_stem/wiki/images/TissueLab3.jpg">
 
