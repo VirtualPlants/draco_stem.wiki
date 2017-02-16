@@ -11,7 +11,7 @@
 * In TissueLab main window, you might need to add the widgets to enable mesh manipulation :
 	* **Viewer 3D** : should be present by default in the bottom right corner
 	* **World Controls** : should be present by default in the bottom left corner (with an empty combobox)
-	* **Topomesh Controls** : follow [this procedure](https://github.com/VirtualPlants/draco_stem/wiki/PropertyTopomesh-in-TissueLab#adding-the-propertytopomesh-applet)) to add it in the bottom left corner
+	* **Topomesh Controls** : follow [this procedure](https://github.com/VirtualPlants/draco_stem/wiki/PropertyTopomesh-in-TissueLab#adding-the-propertytopomesh-applet) to add it in the bottom left corner
 
 <img src="https://github.com/VirtualPlants/draco_stem/wiki/images/TissueLab3.jpg">
 
