@@ -66,6 +66,14 @@ conda install -c tissuelab tissuelab.tissuelab
 ```
 
 * Download the Draco-Stem sources to the directory of your choice and install them
+
+```
+git clone https://github.com/VirtualPlants/tissue_analysis.git
+cd tissue_analysis
+python setup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
+```
+
 ```
 git clone https://github.com/VirtualPlants/draco_stem.git
 cd draco_stem
