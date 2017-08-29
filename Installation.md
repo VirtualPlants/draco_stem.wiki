@@ -81,12 +81,6 @@ python setup.py develop --prefix=$CONDA_ENV_PATH
 cd ..
 ```
 
-* Check your installation by going in the test directory of the Draco-Stem package and running nosetests:
-
-```
-cd draco_stem/test
-nosetests -v
-```
 
 ## Developer procedure
 
@@ -173,9 +167,12 @@ python setup.py develop --prefix=$CONDA_ENV_PATH
 cd ..
 ```
 
+## Testing
+
 * Check your installation by going in the test directory of the Draco-Stem package and running nosetests:
 
 ```
+conda install nose
 cd draco_stem/test
 nosetests -v
 ```
