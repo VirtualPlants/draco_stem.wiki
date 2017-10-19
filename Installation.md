@@ -28,7 +28,7 @@
 
     ```
     bash Miniconda2-latest-MacOSX-x86_64.sh
-    rm Miniconda2-latest-Linux-x86_64.sh
+    rm Miniconda2-latest-MacOSX-x86_64.sh
     ```
 
   * Windows: Execute the installer and follow the instructions
